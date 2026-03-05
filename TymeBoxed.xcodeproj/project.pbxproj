@@ -1,0 +1,624 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D06F2CB0315604020A36B55 /* TymeBoxedHelper in Copy Helper Executable */ = {isa = PBXBuildFile; fileRef = 80AB4A5C5A64DA4E2DF047C0 /* TymeBoxedHelper */; };
+		0EA33D97901E618659DE08C2 /* com.tymeboxed.helper.plist in Copy LaunchDaemon Plist */ = {isa = PBXBuildFile; fileRef = 1922073D483FF31EFED35E16 /* com.tymeboxed.helper.plist */; };
+		16C7ADA13E5595A700176FB9 /* BlockerXPCProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDDDFE556A621D7651C8268D /* BlockerXPCProtocol.swift */; };
+		1CE076B796ED6B0E75F21949 /* BlockerXPCProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDDDFE556A621D7651C8268D /* BlockerXPCProtocol.swift */; };
+		2E15C2CB6F485F76B0085E6E /* BlockerXPCService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BEECE77513130E546AC1E72 /* BlockerXPCService.swift */; };
+		9765B5B4A7A97DDD9CF71886 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B2E9831C6C4F6D44E29C7E /* main.swift */; };
+		A10001AA /* TymeBoxedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A0 /* TymeBoxedApp.swift */; };
+		A10001AB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A1 /* AppDelegate.swift */; };
+		A10001AC /* InstalledApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A2 /* InstalledApp.swift */; };
+		A10001AD /* BlockedURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A3 /* BlockedURL.swift */; };
+		A10001AE /* BlockSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A4 /* BlockSession.swift */; };
+		A10001AF /* AppDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A5 /* AppDiscoveryService.swift */; };
+		A10001B0 /* URLBlockingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A6 /* URLBlockingService.swift */; };
+		A10001B1 /* AppBlockingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A7 /* AppBlockingService.swift */; };
+		A10001B2 /* RelatedURLService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A8 /* RelatedURLService.swift */; };
+		A10001B3 /* PrivilegeHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001A9 /* PrivilegeHelper.swift */; };
+		A10001B4 /* AppListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001BA /* AppListViewModel.swift */; };
+		A10001B5 /* URLBlockViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001BB /* URLBlockViewModel.swift */; };
+		A10001B6 /* BlockSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001BC /* BlockSessionViewModel.swift */; };
+		A10001B7 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001BD /* MainWindowView.swift */; };
+		A10001B8 /* AppSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001BE /* AppSelectorView.swift */; };
+		A10001B9 /* URLSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001BF /* URLSelectorView.swift */; };
+		A10001C0 /* BlockSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001C1 /* BlockSessionView.swift */; };
+		A10001C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10001C3 /* Assets.xcassets */; };
+		A10001C5 /* AppBlockedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001C6 /* AppBlockedView.swift */; };
+		B9DBF6C555113BA3A1A746C2 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C2A6A1A182F8A5681E00B91 /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FB4D21524C0CD79E14CAD8F3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000220 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F35B79F9AF9652E27ED64D1D;
+			remoteInfo = TymeBoxedHelper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		69BECD5F838398699CB3BBDE /* Copy Helper Executable */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				0D06F2CB0315604020A36B55 /* TymeBoxedHelper in Copy Helper Executable */,
+			);
+			name = "Copy Helper Executable";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D95BB52F76ABF10CB7B12134 /* Copy LaunchDaemon Plist */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchDaemons;
+			dstSubfolderSpec = 1;
+			files = (
+				0EA33D97901E618659DE08C2 /* com.tymeboxed.helper.plist in Copy LaunchDaemon Plist */,
+			);
+			name = "Copy LaunchDaemon Plist";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1922073D483FF31EFED35E16 /* com.tymeboxed.helper.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = com.tymeboxed.helper.plist; sourceTree = "<group>"; };
+		1C2A6A1A182F8A5681E00B91 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		2BEECE77513130E546AC1E72 /* BlockerXPCService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlockerXPCService.swift; sourceTree = "<group>"; };
+		335913B99DE5B411BC063500 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		59B2E9831C6C4F6D44E29C7E /* main.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		6A19F9E93E467A3DC7AAC6E4 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		80AB4A5C5A64DA4E2DF047C0 /* TymeBoxedHelper */ = {isa = PBXFileReference; includeInIndex = 0; path = TymeBoxedHelper; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10001A0 /* TymeBoxedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TymeBoxedApp.swift; sourceTree = "<group>"; };
+		A10001A1 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A10001A2 /* InstalledApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstalledApp.swift; sourceTree = "<group>"; };
+		A10001A3 /* BlockedURL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockedURL.swift; sourceTree = "<group>"; };
+		A10001A4 /* BlockSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockSession.swift; sourceTree = "<group>"; };
+		A10001A5 /* AppDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDiscoveryService.swift; sourceTree = "<group>"; };
+		A10001A6 /* URLBlockingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLBlockingService.swift; sourceTree = "<group>"; };
+		A10001A7 /* AppBlockingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBlockingService.swift; sourceTree = "<group>"; };
+		A10001A8 /* RelatedURLService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelatedURLService.swift; sourceTree = "<group>"; };
+		A10001A9 /* PrivilegeHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegeHelper.swift; sourceTree = "<group>"; };
+		A10001BA /* AppListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppListViewModel.swift; sourceTree = "<group>"; };
+		A10001BB /* URLBlockViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLBlockViewModel.swift; sourceTree = "<group>"; };
+		A10001BC /* BlockSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockSessionViewModel.swift; sourceTree = "<group>"; };
+		A10001BD /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		A10001BE /* AppSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSelectorView.swift; sourceTree = "<group>"; };
+		A10001BF /* URLSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLSelectorView.swift; sourceTree = "<group>"; };
+		A10001C1 /* BlockSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockSessionView.swift; sourceTree = "<group>"; };
+		A10001C3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10001C4 /* TymeBoxed.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TymeBoxed.entitlements; sourceTree = "<group>"; };
+		A10001C6 /* AppBlockedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBlockedView.swift; sourceTree = "<group>"; };
+		A10001D0 /* TymeBoxed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TymeBoxed.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDDDFE556A621D7651C8268D /* BlockerXPCProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlockerXPCProtocol.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10001E0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B0511FE5B62054F5841AF0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9DBF6C555113BA3A1A746C2 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		776E8E5F17637BB8A2C7A8D1 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				1C2A6A1A182F8A5681E00B91 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		796A0DF2573F3686A2D6129B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				776E8E5F17637BB8A2C7A8D1 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A10001F0 = {
+			isa = PBXGroup;
+			children = (
+				A10001F1 /* TymeBoxed */,
+				A10001F8 /* Products */,
+				A2C6AF508A3266DA81428D1A /* TymeBoxedHelper */,
+				796A0DF2573F3686A2D6129B /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		A10001F1 /* TymeBoxed */ = {
+			isa = PBXGroup;
+			children = (
+				A10001F2 /* App */,
+				A10001F3 /* Models */,
+				A10001F4 /* Services */,
+				A10001F5 /* ViewModels */,
+				A10001F6 /* Views */,
+				A10001F7 /* Helpers */,
+				A10001F9 /* Resources */,
+				6A19F9E93E467A3DC7AAC6E4 /* Info.plist */,
+			);
+			path = TymeBoxed;
+			sourceTree = "<group>";
+		};
+		A10001F2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A10001A0 /* TymeBoxedApp.swift */,
+				A10001A1 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A10001F3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10001A2 /* InstalledApp.swift */,
+				A10001A3 /* BlockedURL.swift */,
+				A10001A4 /* BlockSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10001F4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10001A5 /* AppDiscoveryService.swift */,
+				A10001A6 /* URLBlockingService.swift */,
+				A10001A7 /* AppBlockingService.swift */,
+				A10001A8 /* RelatedURLService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10001F5 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A10001BA /* AppListViewModel.swift */,
+				A10001BB /* URLBlockViewModel.swift */,
+				A10001BC /* BlockSessionViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A10001F6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10001BD /* MainWindowView.swift */,
+				A10001BE /* AppSelectorView.swift */,
+				A10001BF /* URLSelectorView.swift */,
+				A10001C1 /* BlockSessionView.swift */,
+				A10001C6 /* AppBlockedView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10001F7 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				A10001A9 /* PrivilegeHelper.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		A10001F8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10001D0 /* TymeBoxed.app */,
+				80AB4A5C5A64DA4E2DF047C0 /* TymeBoxedHelper */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10001F9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A10001C3 /* Assets.xcassets */,
+				A10001C4 /* TymeBoxed.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A2C6AF508A3266DA81428D1A /* TymeBoxedHelper */ = {
+			isa = PBXGroup;
+			children = (
+				59B2E9831C6C4F6D44E29C7E /* main.swift */,
+				2BEECE77513130E546AC1E72 /* BlockerXPCService.swift */,
+				CDDDFE556A621D7651C8268D /* BlockerXPCProtocol.swift */,
+				335913B99DE5B411BC063500 /* Info.plist */,
+				1922073D483FF31EFED35E16 /* com.tymeboxed.helper.plist */,
+			);
+			name = TymeBoxedHelper;
+			path = TymeBoxedHelper;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1000200 /* TymeBoxed */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000210 /* Build configuration list for PBXNativeTarget "TymeBoxed" */;
+			buildPhases = (
+				A10001E1 /* Sources */,
+				A10001E0 /* Frameworks */,
+				A10001E2 /* Resources */,
+				D95BB52F76ABF10CB7B12134 /* Copy LaunchDaemon Plist */,
+				69BECD5F838398699CB3BBDE /* Copy Helper Executable */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2555385B168627BF8802B06 /* PBXTargetDependency */,
+			);
+			name = TymeBoxed;
+			productName = TymeBoxed;
+			productReference = A10001D0 /* TymeBoxed.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F35B79F9AF9652E27ED64D1D /* TymeBoxedHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 296309869667EAEA11BDDE7C /* Build configuration list for PBXNativeTarget "TymeBoxedHelper" */;
+			buildPhases = (
+				170854A29768D17FD821AE4B /* Sources */,
+				F5B0511FE5B62054F5841AF0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TymeBoxedHelper;
+			productName = TymeBoxedHelper;
+			productReference = 80AB4A5C5A64DA4E2DF047C0 /* TymeBoxedHelper */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000220 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1000200 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1000230 /* Build configuration list for PBXProject "TymeBoxed" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10001F0;
+			productRefGroup = A10001F8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1000200 /* TymeBoxed */,
+				F35B79F9AF9652E27ED64D1D /* TymeBoxedHelper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10001E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001C2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		170854A29768D17FD821AE4B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9765B5B4A7A97DDD9CF71886 /* main.swift in Sources */,
+				2E15C2CB6F485F76B0085E6E /* BlockerXPCService.swift in Sources */,
+				16C7ADA13E5595A700176FB9 /* BlockerXPCProtocol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10001E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001AA /* TymeBoxedApp.swift in Sources */,
+				A10001AB /* AppDelegate.swift in Sources */,
+				A10001AC /* InstalledApp.swift in Sources */,
+				A10001AD /* BlockedURL.swift in Sources */,
+				A10001AE /* BlockSession.swift in Sources */,
+				A10001AF /* AppDiscoveryService.swift in Sources */,
+				A10001B0 /* URLBlockingService.swift in Sources */,
+				A10001B1 /* AppBlockingService.swift in Sources */,
+				A10001B2 /* RelatedURLService.swift in Sources */,
+				A10001B3 /* PrivilegeHelper.swift in Sources */,
+				A10001B4 /* AppListViewModel.swift in Sources */,
+				A10001B5 /* URLBlockViewModel.swift in Sources */,
+				A10001B6 /* BlockSessionViewModel.swift in Sources */,
+				A10001B7 /* MainWindowView.swift in Sources */,
+				A10001B8 /* AppSelectorView.swift in Sources */,
+				A10001B9 /* URLSelectorView.swift in Sources */,
+				A10001C0 /* BlockSessionView.swift in Sources */,
+				A10001C5 /* AppBlockedView.swift in Sources */,
+				1CE076B796ED6B0E75F21949 /* BlockerXPCProtocol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A2555385B168627BF8802B06 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = TymeBoxedHelper;
+			target = F35B79F9AF9652E27ED64D1D /* TymeBoxedHelper */;
+			targetProxy = FB4D21524C0CD79E14CAD8F3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		78A44D2E0C00B9847852989B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TymeBoxedHelper/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tymeboxed.helper;
+				PRODUCT_MODULE_NAME = TymeBoxedHelper;
+				PRODUCT_NAME = TymeBoxedHelper;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1000240 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000241 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A1000242 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TymeBoxed/Resources/TymeBoxed.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TymeBoxed/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 TymeBoxed. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tymeboxed.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1000243 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TymeBoxed/Resources/TymeBoxed.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TymeBoxed/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 TymeBoxed. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tymeboxed.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C2EE13253F3D7D09765CB303 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TymeBoxedHelper/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tymeboxed.helper;
+				PRODUCT_MODULE_NAME = TymeBoxedHelper;
+				PRODUCT_NAME = TymeBoxedHelper;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		296309869667EAEA11BDDE7C /* Build configuration list for PBXNativeTarget "TymeBoxedHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2EE13253F3D7D09765CB303 /* Release */,
+				78A44D2E0C00B9847852989B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000210 /* Build configuration list for PBXNativeTarget "TymeBoxed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000242 /* Debug */,
+				A1000243 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000230 /* Build configuration list for PBXProject "TymeBoxed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000240 /* Debug */,
+				A1000241 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1000220 /* Project object */;
+}
